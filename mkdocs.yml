@@ -35,6 +35,7 @@ theme:
 
 nav:
   - Home: index.md
+  - The Makerspace: makerspace.md
   - CNC: cnc.md
   - Laser Cutters:
       - Overview: lasercutters.md

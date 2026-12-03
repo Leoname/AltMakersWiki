@@ -13,6 +13,10 @@ Each category page below covers the same set of sections, in this order:
 - **Safety** — required training, PPE, and general safety rules for the category
 - **FAQ** — common questions specific to that category
 
+## Start here
+
+- [The Makerspace](makerspace.md) — entrance (Nuki / keyfob), fire extinguishers, first aid, lights, heaters
+
 ## Categories
 
 - [CNC](cnc.md)
@@ -25,7 +29,7 @@ Each category page below covers the same set of sections, in this order:
 ## Before You Use Anything
 
 !!! danger "Read this first"
-    If you have not been trained/certified on a specific machine, do not use it. Check the **Safety** section of the relevant category page, and ask a shop lead if you're unsure.
+    If you have not been trained/certified on a specific machine, do not use it. Check the **Safety** section of the relevant category page, and ask a shop lead if you're unsure. For space-wide safety gear (fire extinguishers, first aid), see [The Makerspace](makerspace.md).
 
 ## Maintaining This Wiki
 
