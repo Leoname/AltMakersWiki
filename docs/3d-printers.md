@@ -1,5 +1,12 @@
 # 3D Printers
 
+<figure markdown="span">
+  ![3D printer setup](img/3d-printers/IMG_7960.jpg)
+  <figcaption markdown="span">Left: [Prusa Core One](#prusa-core-one-plapetg), right: [Prusa XL](#prusa-xl-5t)</figcaption>
+</figure>
+
+---
+
 We run Original Prusa FFF (filament) printers, each currently dedicated to a specific material family. We have ordered the INDX tool changer for 2 of the printers which will enable you to do multi material, multi color prints on 3 of the 4 printers that we have. Pick your printer by material first (PLA/PETG vs. flexible TPU vs. abrasive carbon-fiber/nylon composites need different machines), then by size (the XL's larger, multi-tool bed vs. the Core One's single-tool bed). All FFF machines currently run **0.4mm nozzles** and **Prusament-brand filament only** — see the [Prusa Slicer](#prusa-slicer) section below for why that matters and how to pick the right settings.
 
 ## Control Software
@@ -19,11 +26,7 @@ Each physical printer in the shop is a separate profile/preset in Prusa Slicer (
 
 **Choosing the right filament profile**
 
-We only stock **Prusament** filament, specifically because PrusaSlicer ships with verified, pre-tuned profiles for it (temperatures, cooling, flow, retraction) rather than the generic guesses used for unknown third-party filament — using the matching Prusament profile is how we get consistently good prints without members needing to tune settings by hand. To pick it:
-
-1. Open the filament dropdown (or run the Configuration Wizard → Filaments tab) and select the **Prusament** vendor.
-2. Choose the profile matching your material and the machine you're using — e.g. Prusament PLA, Prusament PETG, Prusament TPU, Prusament nylon/CF blends — matched to whichever Core One or XL tool is loaded with that material.
-3. If a filament profile shows up with a red flag, it's marked incompatible with your current printer/nozzle profile — don't use it. Double-check you've selected the right printer profile first; a red flag is usually a sign the printer and filament profiles don't agree on nozzle size or printer model.
+We only stock **Prusament** filament so you can use PrusaSlicer's verified system profiles. See [Filaments](#filaments) for what's available, how to pick the matching profile, and how to change filament on the XL.
 
 **Connecting to a printer over Prusa Connect**
 
@@ -78,12 +81,18 @@ A Prusa Core One — Prusa's enclosed, CoreXY FFF printer — dedicated to PLA a
 
 **Basic Operating Steps**
 
-1. Turn the printer on from the back right side.
+1. Turn the printer on from the back right side — look for the recessed red rocker switch above the power cable (flip to **I**).
+
+    <figure markdown="span">
+      ![Core One rear power switch and cable](img/3d-printers/IMG_7964-power-switch.jpg){ width="280" }
+      <figcaption markdown="span">Core One power switch (back right)</figcaption>
+    </figure>
+
 2. Check the build plate
  - Is the correct plate inserted?: Smooth: PLA only, never use PETG on the smooth plate ; Textured: best for PETG, PLA can be used; Satin: happy medium, best for both PLA and PETG
  - Is the build plate clean? No left over material in the corner, no fingerprints.
  - Is the build plate properly inserted?  Resting against the screws in the back, centered, name of the plate right-side up when you read it?
-3. From the printer's touchscreen, change filament through the built-in wizard (or load if it's not already loaded) This preheats the nozzle and purges the old color/material automatically. Skip this step if you want to use the material that is already loaded.
+3. From the printer's touchscreen, change filament through the built-in wizard if needed (or skip if the loaded material is already what you want). Details and material choice: [Filaments](#filaments).
 4. Slice your model in Prusa Slicer using the _Prusa CORE One HF0.4 nozzle_ printer profile and the correct Prusament filament profile, then send the job via Prusa Connect. (You will have be added to the Prusa Connect Team after training so you can access the printers).
 5. Start the print from Prusa Connect or the touchscreen; the printer will home and run its automatic bed-leveling/first-layer calibration before printing starts — watch the first layer go down before walking away.
 5. When the print finishes, let the bed cool before removing the part (PETG in particular can warp/stick if forced off while still warm), clear any brim/skirt debris.
@@ -169,12 +178,18 @@ The Prusa XL is a larger, CoreXY printer that supports **5 independent tool head
 
 **Basic Operating Steps**
 
-1. Turn the printer on from the back right side.
+1. Turn the printer on from the back right side — look for the red rocker switch under the power cable at the rear base (flip to **I**).
+
+    <figure markdown="span">
+      ![Prusa XL rear power switch and cable](img/3d-printers/IMG_7963-power-switch.jpg){ width="280" }
+      <figcaption markdown="span">Prusa XL power switch (back right, under the power cable)</figcaption>
+    </figure>
+
 2. Check the build plate
  - Is the correct plate inserted?: Smooth: PLA only, never use PETG on the smooth plate ; Textured: best for PETG, PLA can be used; Satin: happy medium, best for both PLA and PETG
  - Is the build plate clean? No left over material in the corner, no fingerprints.
  - Is the build plate properly inserted?  Resting against the screws in the back, centered, name of the plate right-side up when you read it?
-3. From the printer's touchscreen, change filament through the built-in wizard (or load if it's not already loaded) This preheats the nozzle and purges the old color/material automatically. Skip this step if you want to use the material that is already loaded. Each tool has it's own material spool, 1-3 are on the left, 4 and 5 are on the right.  The points where the material is inserted into the boden tube to go into the machine are numbered so you know what material is for what tool.
+3. Change filament if needed via the touchscreen wizard — see [Changing filament (Prusa XL)](#changing-filament-prusa-xl) for the numbered ports (tools 1–3 left, 4–5 right) and menu photos. Skip this if the loaded material is already what you want.
 4. Slice your model in Prusa Slicer using the _Original Prusa XL - 5T Input Shaper 0.4 nozzle_ printer profile and the correct Prusament filament profile, then send the job via Prusa Connect. (You will have be added to the Prusa Connect Team after training so you can access the printers).
 5. Start the print from Prusa Connect or the touchscreen; the printer will home and run its automatic bed-leveling/first-layer calibration before printing starts — watch the first layer go down before walking away.
 5. When the print finishes, let the bed cool before removing the part (PETG in particular can warp/stick if forced off while still warm), clear any brim/skirt debris.
@@ -185,6 +200,83 @@ The Prusa XL is a larger, CoreXY printer that supports **5 independent tool head
 - [Tools Mapping and Filament Mapping (XL, MMU3)](https://help.prusa3d.com/article/tools-mapping-and-filament-mapping-xl-mmu3_732461)
 
 ---
+
+## Filaments
+
+We stock **Prusament** filament only — PrusaSlicer ships with verified, pre-tuned profiles for it (temperatures, cooling, flow, retraction), which is how we get consistent prints without hand-tuning. Do not bring third-party filament for the shop printers.
+
+### What's available
+
+The everyday stock is **PLA**, **PETG**, and **TPU**. Spools live in sealed waterproof tubs near the printers so they stay dry. Need a different color, or not sure which material fits your part? Ask in **`#machine-3d-printing`** on Discord or come to office hours.
+
+<figure markdown="span">
+  ![PLA filament stored in waterproof tubs](img/3d-printers/IMG_7965-filament-storage.jpg){ width="360" }
+  <figcaption markdown="span">Filament storage — keep tubs closed when you're done</figcaption>
+</figure>
+
+| Material | What it is | Good for | Prusa guide |
+|---|---|---|---|
+| **PLA** | Plant-based polyester; easiest to print, low warp, good detail | Prototypes, detailed models, most general parts | [PLA](https://help.prusa3d.com/article/pla_2062) |
+| **PETG** | Tough glycol-modified PET; stronger and more heat/water resistant than PLA | Mechanical parts, holders, outdoor-ish use below ~80 °C | [PETG](https://help.prusa3d.com/article/petg_2059) |
+| **TPU** | Flexible elastomer (we stock Prusament TPU 95A); slower/trickier to print | Soft, bendable parts — use the dedicated TPU Core One | [TPU 95A](https://help.prusa3d.com/article/prusament-tpu-95a-material-guide_899653) · [Flexible materials](https://help.prusa3d.com/article/flexible-materials_2057) |
+
+Compare materials side-by-side in Prusa's [Filament Material Guide](https://help.prusa3d.com/filament-material-guide). Nylon / carbon-fiber blends are reserved for the dedicated CF/Nylon Core One once that machine is set up — not part of the everyday open stock.
+
+### Use the official Prusament profiles
+
+In PrusaSlicer, open the **Filament** dropdown and pick the matching **Prusament** system preset for the material (and printer/tool) you're actually using — e.g. _Prusament PLA_, _Prusament PETG_, _Prusament TPU_. Prefer the locked system presets over generic or custom ones.
+
+<figure markdown="span">
+  ![PrusaSlicer filament dropdown showing Prusament system presets](img/3d-printers/prusa-slicer-filament-profile.jpg)
+  <figcaption markdown="span">Select the official Prusament system profile that matches the loaded filament</figcaption>
+</figure>
+
+!!! warning "Wrong profile = bad prints"
+    If you accidentally choose the wrong printing/filament profile for the filament that's loaded, you'll run into issues (poor adhesion, stringing, under/over-extrusion, or worse). Always double-check the filament preset matches what's on the machine before you slice.
+
+### Changing filament (Prusa XL)
+
+The XL is the fiddly one: **five tools**, each with its own spool. Tools **1–3** feed from the left, tools **4–5** from the right. The numbered insert points on the filament guide blocks match the tool numbers in the slicer and on the touchscreen — load the wrong port and the wrong material/color will print.
+
+<figure markdown="span">
+  ![XL filament guide for tools 1 and 2 with spools](img/3d-printers/IMG_7971-xl-tools-1-2.jpg){ width="320" }
+  <figcaption markdown="span">Tools **1–2** (left side) — numbered ports on the guide block</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![XL filament guide for tools 4 and 5](img/3d-printers/IMG_7972-xl-tools-4-5.jpg){ width="320" }
+  <figcaption markdown="span">Tools **4–5** (right side)</figcaption>
+</figure>
+
+!!! tip "Follow these steps in order"
+    On the XL touchscreen, work through the filament change in this order — don't skip ahead.
+
+1. Open **Filament** from the main menu.
+
+    <figure markdown="span">
+      ![XL touchscreen main menu with Filament selected](img/3d-printers/IMG_7967-xl-filament-menu.jpg){ width="360" }
+      <figcaption markdown="span">Main menu → **Filament**</figcaption>
+    </figure>
+
+2. Check **Loaded Filaments** (which material/nozzle each tool thinks it has).
+
+    <figure markdown="span">
+      ![XL Loaded Filaments list for tools 1–5](img/3d-printers/IMG_7970-xl-loaded-filaments.jpg){ width="360" }
+      <figcaption markdown="span">Confirm each tool's loaded material before you change anything</figcaption>
+    </figure>
+
+3. Use **Load / Unload / Change** for the tool you need — the wizard preheats and purges for you.
+
+Core Ones are simpler: use the built-in filament wizard on the touchscreen (same idea, one tool). Skip the change if the material already on the machine is what you want.
+
+### Recycling scrap
+
+Failed prints, brims, skirts, and support material go in the labeled recycling bins by material — **PLA** and **PETG** are separate. Mix them and the batch is harder/impossible to recycle.
+
+<figure markdown="span">
+  ![PLA and PETG recycling bins under the printers](img/3d-printers/IMG_7966-recycling-bins.jpg){ width="360" }
+  <figcaption markdown="span">Segregate scrap by material — don't mix PLA and PETG</figcaption>
+</figure>
 
 ## Design Software
 
@@ -306,7 +398,7 @@ Solidworks is used and has been used for decades in Engineering CAD.  For this r
 A: Start from the material you need: PLA or PETG → Core One (PLA/PETG); flexible parts → Core One (TPU); carbon-fiber-reinforced or nylon parts → Core One (CF/Nylon); a part too large for a Core One's bed, or a job with multiple parts/materials in one run → Prusa XL.
 
 **Q: Do I need to bring my own filament/material?**
-A: No — the shop only runs Prusament filament on these printers, since Prusa Slicer's verified Prusament profiles are what gets consistently good results without manual tuning. Bringing third-party filament isn't supported on the shop printers under current policy. 
+A: No — see [Filaments](#filaments). Shop printers run Prusament only; request other colors in `#machine-3d-printing` or at office hours. 
 
 **Q: How do I reserve print time?**
 A: There is no "reservation". Instead there is a print queue.  If someone is using the printer, upload your print to the queue and once the printer is set to ready the next print in the queue can be started.

@@ -108,3 +108,10 @@
 .md-typeset table:not([class]) thead:has(th:empty:first-child + th:empty:last-child) {
   display: none;
 }
+
+/* Image captions under figures */
+.md-typeset figcaption {
+  font-size: 0.7rem;
+  opacity: 0.75;
+  margin-top: 0.4rem;
+}
