@@ -1,5 +1,12 @@
 # Laser Cutters
 
+<figure markdown="span">
+  ![Monport laser cutter with exhaust filtration](img/Laser/IMG_7975-header.jpg)
+  <figcaption markdown="span">Laser cutter and exhaust / air filtration</figcaption>
+</figure>
+
+---
+
 The laser cutting area is for engraving and cutting thin, flat sheet materials (wood, acrylic, leather, cardboard, etc.) using a focused laser beam controlled through Lightburn software. Use a laser cutter when you need clean, precise 2D cuts or surface engraving on flat stock within the machine's thickness limit; use the CNC router instead for thicker stock, 3D shaping, or materials that aren't laser-safe. 
 
 ## Quick Start: Cutting on the Effi 16s
