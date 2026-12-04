@@ -88,10 +88,10 @@ A Prusa Core One — Prusa's enclosed, CoreXY FFF printer — dedicated to PLA a
       <figcaption markdown="span">Core One power switch (back right)</figcaption>
     </figure>
 
-2. Check the build plate
- - Is the correct plate inserted?: Smooth: PLA only, never use PETG on the smooth plate ; Textured: best for PETG, PLA can be used; Satin: happy medium, best for both PLA and PETG
+2. Check the build plate — see [Build plates](#build-plates) for which sheet to use (**never PETG on smooth**).
+ - Is the correct plate inserted?
  - Is the build plate clean? No left over material in the corner, no fingerprints.
- - Is the build plate properly inserted?  Resting against the screws in the back, centered, name of the plate right-side up when you read it?
+ - Is the build plate properly inserted? Resting against the screws in the back, centered, name of the plate right-side up when you read it?
 3. From the printer's touchscreen, change filament through the built-in wizard if needed (or skip if the loaded material is already what you want). Details and material choice: [Filaments](#filaments).
 4. Slice your model in Prusa Slicer using the _Prusa CORE One HF0.4 nozzle_ printer profile and the correct Prusament filament profile, then send the job via Prusa Connect. (You will have be added to the Prusa Connect Team after training so you can access the printers).
 5. Start the print from Prusa Connect or the touchscreen; the printer will home and run its automatic bed-leveling/first-layer calibration before printing starts — watch the first layer go down before walking away.
@@ -185,10 +185,10 @@ The Prusa XL is a larger, CoreXY printer that supports **5 independent tool head
       <figcaption markdown="span">Prusa XL power switch (back right, under the power cable)</figcaption>
     </figure>
 
-2. Check the build plate
- - Is the correct plate inserted?: Smooth: PLA only, never use PETG on the smooth plate ; Textured: best for PETG, PLA can be used; Satin: happy medium, best for both PLA and PETG
+2. Check the build plate — see [Build plates](#build-plates) for which sheet to use (**never PETG on smooth**).
+ - Is the correct plate inserted?
  - Is the build plate clean? No left over material in the corner, no fingerprints.
- - Is the build plate properly inserted?  Resting against the screws in the back, centered, name of the plate right-side up when you read it?
+ - Is the build plate properly inserted? Resting against the screws in the back, centered, name of the plate right-side up when you read it?
 3. Change filament if needed via the touchscreen wizard — see [Changing filament (Prusa XL)](#changing-filament-prusa-xl) for the numbered ports (tools 1–3 left, 4–5 right) and menu photos. Skip this if the loaded material is already what you want.
 4. Slice your model in Prusa Slicer using the _Original Prusa XL - 5T Input Shaper 0.4 nozzle_ printer profile and the correct Prusament filament profile, then send the job via Prusa Connect. (You will have be added to the Prusa Connect Team after training so you can access the printers).
 5. Start the print from Prusa Connect or the touchscreen; the printer will home and run its automatic bed-leveling/first-layer calibration before printing starts — watch the first layer go down before walking away.
@@ -221,6 +221,34 @@ The everyday stock is **PLA**, **PETG**, and **TPU**. Spools live in sealed wate
 | **TPU** | Flexible elastomer (we stock Prusament TPU 95A); slower/trickier to print | Soft, bendable parts — use the dedicated TPU Core One | [TPU 95A](https://help.prusa3d.com/article/prusament-tpu-95a-material-guide_899653) · [Flexible materials](https://help.prusa3d.com/article/flexible-materials_2057) |
 
 Compare materials side-by-side in Prusa's [Filament Material Guide](https://help.prusa3d.com/filament-material-guide). Nylon / carbon-fiber blends are reserved for the dedicated CF/Nylon Core One once that machine is set up — not part of the everyday open stock.
+
+### Build plates
+
+Match the spring-steel sheet to your filament before you start. The tab on each sheet says which kind it is (**smooth**, **textured**, or **satin**).
+
+Different surfaces grip filament differently: **smooth PEI** holds very hard (great for PLA, too aggressive for PETG), **textured** releases more easily (safer for PETG; PLA may need a clean sheet or a switch to smooth if the first layer won't stick), and **satin** sits in between so either material usually works.
+
+<figure markdown="span">
+  ![Prusa smooth, textured, and satin build plates stacked](img/3d-printers/IMG_7962-build-plates.jpg){ width="420" }
+  <figcaption markdown="span">Smooth (top), textured (middle), satin (bottom)</figcaption>
+</figure>
+
+| Plate | Use for | Don't |
+|---|---|---|
+| **Smooth** | **PLA** | **Never put PETG on the smooth plate** — it can bond so hard it damages the PEI when you remove the part |
+| **Textured** | **PETG** (best); PLA can work | Prefer smooth for PLA if adhesion is weak |
+| **Satin** | **PLA or PETG** (happy medium) | — |
+
+!!! warning "PETG on smooth = ruined plate"
+    **PETG must not go on the smooth PEI sheet.** It sticks harder than PLA and can tear the coating when you flex the sheet. Use textured or satin for PETG. PLA is fine on smooth (preferred) or satin. Prusa says the same: PETG on smooth PEI can damage the sheet ([PETG](https://help.prusa3d.com/article/petg_2059), [Smooth steel sheet](https://help.prusa3d.com/article/smooth-steel-sheet_196550)).
+
+**Prusa references**
+
+- [Flexible steel sheets (overview)](https://help.prusa3d.com/article/flexible-steel-sheets-guidepost_2195)
+- [Smooth steel sheet](https://help.prusa3d.com/article/smooth-steel-sheet_196550) — strong adhesion; PETG/TPU can damage it
+- [Textured steel sheet](https://help.prusa3d.com/article/textured-steel-sheet_196534) — preferred for PETG and flex
+- [Satin steel sheet](https://help.prusa3d.com/article/satin-steel-sheet_196526) — middle ground for PLA and PETG
+- [PLA](https://help.prusa3d.com/article/pla_2062) · [PETG](https://help.prusa3d.com/article/petg_2059) · [Filament Material Guide](https://help.prusa3d.com/filament-material-guide) (sheet compatibility table)
 
 ### Use the official Prusament profiles
 
